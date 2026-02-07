@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+
+<style>
+body {
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#111;
+  font-family:Arial;
+}
+
+#gift {
+  background:#ff4d6d;
+  color:white;
+  padding:20px 40px;
+  border-radius:30px;
+  cursor:pointer;
+  font-size:20px;
+}
+
+#poster {
+  display:none;
+  text-align:center;
+  color:white;
+  animation:fade 1.5s;
+}
+
+img {
+  width:300px;
+  border-radius:20px;
+}
+
+@keyframes fade {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="gift" onclick="openGift()">Open Your Gift 🎁</div>
+
+<div id="poster">
+  <img src="poster.jpg">
+  <h1>I Love You ❤️</h1>
+  <p>You’re my favorite person in the world.</p>
+</div>
+
+<script>
+function openGift(){
+  document.getElementById("gift").style.display="none";
+  document.getElementById("poster").style.display="block";
+}
+</script>
+
+</body>
+</html>
